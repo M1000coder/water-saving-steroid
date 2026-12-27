@@ -1,0 +1,198 @@
+[
+ {
+  "name": "Shower water use",
+  "unit": "L",
+  "fields": [
+   {
+    "label": "Minutes",
+    "default": 8.0
+   },
+   {
+    "label": "Flow (L/min)",
+    "default": 9.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Shorter shower saving",
+  "unit": "L/year",
+  "fields": [
+   {
+    "label": "Minutes saved",
+    "default": 3.0
+   },
+   {
+    "label": "Flow (L/min)",
+    "default": 9.0
+   },
+   {
+    "label": "Showers per week",
+    "default": 7.0
+   }
+  ],
+  "expr": "a*b*c*52"
+ },
+ {
+  "name": "Toilet flush saving",
+  "unit": "L/day",
+  "fields": [
+   {
+    "label": "Flushes per day",
+    "default": 12.0
+   },
+   {
+    "label": "Litres saved per flush",
+    "default": 3.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Dripping tap loss",
+  "unit": "L/day",
+  "fields": [
+   {
+    "label": "Drips per minute",
+    "default": 20.0
+   },
+   {
+    "label": "ml per drip",
+    "default": 0.25
+   }
+  ],
+  "expr": "a*b*1440/1000"
+ },
+ {
+  "name": "Rain tank capture",
+  "unit": "L/month",
+  "fields": [
+   {
+    "label": "Roof area (m\u00b2)",
+    "default": 80.0
+   },
+   {
+    "label": "Rain (mm/month)",
+    "default": 45.0
+   },
+   {
+    "label": "Runoff share (0-1)",
+    "default": 0.8
+   }
+  ],
+  "expr": "a*b*c"
+ },
+ {
+  "name": "Garden watering need",
+  "unit": "L/week",
+  "fields": [
+   {
+    "label": "Area (m\u00b2)",
+    "default": 60.0
+   },
+   {
+    "label": "Litres per m\u00b2/week",
+    "default": 15.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Washing machine use",
+  "unit": "L/year",
+  "fields": [
+   {
+    "label": "Loads per week",
+    "default": 4.0
+   },
+   {
+    "label": "Litres per load",
+    "default": 50.0
+   }
+  ],
+  "expr": "a*b*52"
+ },
+ {
+  "name": "Dishwasher vs hand saving",
+  "unit": "L/week",
+  "fields": [
+   {
+    "label": "Loads per week",
+    "default": 7.0
+   },
+   {
+    "label": "Hand washing (L/load)",
+    "default": 35.0
+   },
+   {
+    "label": "Machine (L/load)",
+    "default": 10.0
+   }
+  ],
+  "expr": "a*(b-c)"
+ },
+ {
+  "name": "Bath vs shower difference",
+  "unit": "L",
+  "fields": [
+   {
+    "label": "Bath (L)",
+    "default": 120.0
+   },
+   {
+    "label": "Shower minutes",
+    "default": 8.0
+   },
+   {
+    "label": "Flow (L/min)",
+    "default": 9.0
+   }
+  ],
+  "expr": "a-b*c"
+ },
+ {
+  "name": "Water bill saving",
+  "unit": "\u20ac/year",
+  "fields": [
+   {
+    "label": "Saved (m\u00b3/year)",
+    "default": 18.0
+   },
+   {
+    "label": "Price (\u20ac/m\u00b3)",
+    "default": 4.2
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Pool evaporation",
+  "unit": "L/week",
+  "fields": [
+   {
+    "label": "Pool area (m\u00b2)",
+    "default": 32.0
+   },
+   {
+    "label": "Evaporation (mm/day)",
+    "default": 5.0
+   }
+  ],
+  "expr": "a*b*7"
+ },
+ {
+  "name": "Daily use per person",
+  "unit": "L/person/day",
+  "fields": [
+   {
+    "label": "Household use (L/day)",
+    "default": 420.0
+   },
+   {
+    "label": "People",
+    "default": 3.0
+   }
+  ],
+  "expr": "a/b"
+ }
+]
